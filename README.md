@@ -1,10 +1,8 @@
 # ZKP Credential Simulation
 
-Simulation code and data for the paper:
+Simulation code and benchmark data for comparing zero-knowledge proof approaches for privacy-preserving academic credentials.
 
-**"Selective Disclosure for Academic Credentials on Permissioned Blockchains: A Comparative Analysis of Hyperledger Fabric with Bulletproofs versus Hyperledger Indy"**
-
-*Submitted to IET Blockchain (2026)*
+**Research Topic:** Selective Disclosure for Academic Credentials on Permissioned Blockchains
 
 ## Overview
 
@@ -144,29 +142,9 @@ Simulation parameters are defined in `config/parameters.json` and match Table 4.
 }
 ```
 
-## Citation
-
-If you use this code or data, please cite:
-
-```bibtex
-@article{tuncer2026selective,
-  title={Selective Disclosure for Academic Credentials on Permissioned Blockchains:
-         A Comparative Analysis of Hyperledger Fabric with Bulletproofs versus Hyperledger Indy},
-  author={Tuncer, Sefa and [Co-authors]},
-  journal={IET Blockchain},
-  year={2026}
-}
-```
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-- **Author**: Sefa Tuncer
-- **Email**: [Corresponding author email]
-- **Institution**: [University/Institution]
 
 ## Acknowledgments
 
