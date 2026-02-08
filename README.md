@@ -51,7 +51,7 @@ zkp-credential-simulation/
 
 ```bash
 # Clone the repository
-git clone https://github.com/tuncersefa/zkp-credential-simulation.git
+git clone https://github.com/sefatuncer/zkp-credential-simulation.git
 cd zkp-credential-simulation
 
 # Create virtual environment
